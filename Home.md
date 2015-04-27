@@ -35,7 +35,7 @@ See also: [Grep and Sed Equivalent for XML Command Line Processing](http://stack
 
 # YAML, TOML
 
-Using jq with a format converter (like [mine](https://github.com/dbohdan/remarshal)) appears to be the best option.
+Using jq with a format converter like [Remarshal](https://github.com/dbohdan/remarshal) appears to be the best option.
 
 # Configuration files
 
