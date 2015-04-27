@@ -12,7 +12,7 @@ Awk is a POSIX-standard command line tool for processing this sort of data.
 
 ## SQL-based utilities
 
-| Name | Programming language and Database engine | Features | Usage link | License |
+| Name | Programming language and database engine | Features | Usage link | License |
 |------|------------------------------------------|----------|------------|---------|
 | [q](https://github.com/harelba/q) | Python, SQLite 3 | Use header row for column names, custom input and output encoding, gzipped input, custom input field separator (string literal), custom output field separator, custom output formatting, table JOINs, Python module. | [Usage](https://github.com/harelba/q/blob/master/doc/USAGE.markdown) | GNU GPL 3 |
 | [sqawk](https://github.com/tjunier/sqawk) | C, SQLite 3 | Use header row for column names, column name aliases, can skip lines until a regexp matches, custom input field separator (string literal, per-file), keep SQLite file, show generated SQL, table JOINs. | [Usage](https://github.com/tjunier/sqawk/blob/master/sqawk.1) | ? |
