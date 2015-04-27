@@ -1,6 +1,16 @@
-What follows is a list of text-based file formats with command line tools for Linux for manipulating each.
+What follows is a list of text-based file formats with command line tools for manipulating each (with a focus on Linux).
 
-## CSV, TSV
+# DSV
+
+Delimiter-separated values, including CSV, TSV, etc.
+
+## Awk
+
+Awk is a POSIX-standard command line tool for processing this sort of data.
+
+* http://www.thegeekstuff.com/2011/06/awk-nawk-gawk/
+
+## SQL-based utilities
 
 | Name | Programming language | Database engine | Features | Usage link | License |
 |------|----------------------|-----------------|----------|------------|---------|
@@ -11,7 +21,7 @@ What follows is a list of text-based file formats with command line tools for Li
 | [termsql](https://github.com/tobimensch/termsql) | Python | SQLite 3 | Use header rows for column names, custom field separator (regexp), custom record separator (string literal), lines as columns, skip a given number of lines and the beginning and at the end, merge selected columns into one, HTML, CSV, SQL and Tcl output. | [Manual](http://tobimensch.github.io/termsql/) | MIT |
 | [textql](https://github.com/dinedal/textql) | Go | SQLite 3 | Use header rows for column names, keep SQLite file, custom input field separator (string literal). | [Usage](https://github.com/dinedal/textql#usage) | MIT |
 
-## XML, HTML
+# XML, HTML
 
 * [XMLStarlet](http://xmlstar.sourceforge.net/overview.php)
 
@@ -19,19 +29,19 @@ What follows is a list of text-based file formats with command line tools for Li
 
 See also: [Grep and Sed Equivalent for XML Command Line Processing](http://stackoverflow.com/questions/91791/grep-and-sed-equivalent-for-xml-command-line-processing) on StackOverflow.
 
-## JSON
+# JSON
 
 * [jq](http://stedolan.github.io/jq/manual/)
 
-## YAML, TOML
+# YAML, TOML
 
 Using jq with a format converter (like [mine](https://github.com/dbohdan/remarshal)) appears to be the best option.
 
-## Configuration files
+# Configuration files
 
 * [Augeas](http://augeas.net) — can extract data from and modify [a number of file formats](http://augeas.net/stock_lenses.html). However, not all format are equally well supported by Augeas and for some formats only a limited subset of all valid files can be parsed.
 
-## Bonus round: CLIs for single-file databases
+# Bonus round: CLIs for single-file databases
 
 | Name | Description | File format |
 |------|-------------|-------------|
@@ -41,6 +51,6 @@ Using jq with a format converter (like [mine](https://github.com/dbohdan/remarsh
 
 <hr>
 
-## License
+# License
 
 The contents of this wiki is licensed under a [Creative Commons Attribution 4.0 International License](http://creativecommons.org/licenses/by/4.0/). By contributing to the wiki you release your contribution under this license.
