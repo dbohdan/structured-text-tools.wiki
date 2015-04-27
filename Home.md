@@ -32,6 +32,7 @@ See also: [Grep and Sed Equivalent for XML Command Line Processing](http://stack
 # JSON
 
 * [jq](http://stedolan.github.io/jq/manual/)
+* [json](https://github.com/trentm/json) - Similar ot JQ, written in JS.
 
 # YAML, TOML
 
