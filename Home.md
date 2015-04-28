@@ -31,8 +31,12 @@ See also: [Grep and Sed Equivalent for XML Command Line Processing](http://stack
 
 # JSON
 
-* [jq](http://stedolan.github.io/jq/manual/)
-* [json](https://github.com/trentm/json) - Similar to JQ, written in JS.
+| Name and link | Description |
+|---------------|-------------|
+| [jq](http://stedolan.github.io/jq/manual/) | A command line tool that implements a functional [DSL](https://en.wikipedia.org/wiki/Domain-specific_language) for creating and manipulating JSON. It can convert JSON to other formats. |
+| [jshon](http://kmkeen.com/jshon/) | Create and manipulate JSON using [getopt](https://en.wikipedia.org/wiki/Getopt)-style command-line options. |
+| [json](https://github.com/trentm/json) | Similar to JQ, written in JS. |
+| [json2](https://github.com/vi/json2) | Convert JSON to and from flat, greppable lists of "path=value" statements. Modeled after [xml2](#xml-html). |
 
 # YAML, TOML
 
