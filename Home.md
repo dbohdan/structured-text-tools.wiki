@@ -1,5 +1,15 @@
 What follows is a list of text-based file formats with command line tools for manipulating each (with a focus on Linux).
 
+# Table of contents
+
+* [DSV](#dsv)
+* [XML, HTML](#xml-html)
+* [JSON](#json)
+* [YAML, TOML](#yaml-toml)
+* [Configuration files](#configuration-files)
+* [Bonus round: CLIs for single-file databases](#bonus-round-clis-for-single-file-databases)
+* [License](#license)
+
 # DSV
 
 Delimiter-separated values, including CSV, TSV, etc.
