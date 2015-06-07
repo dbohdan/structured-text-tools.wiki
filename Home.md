@@ -6,6 +6,7 @@ What follows is a list of text-based file formats with command line tools for ma
 * [XML, HTML](#xml-html)
 * [JSON](#json)
 * [YAML, TOML](#yaml-toml)
+* [INI](#ini)
 * [Configuration files](#configuration-files)
 * [Bonus round: CLIs for single-file databases](#bonus-round-clis-for-single-file-databases)
 * [License](#license)
@@ -51,6 +52,13 @@ See also: [Grep and Sed Equivalent for XML Command Line Processing](http://stack
 # YAML, TOML
 
 Using jq with a format converter like [Remarshal](https://github.com/dbohdan/remarshal) appears to be the best option.
+
+# INI
+
+| Name and link | Platform | License | Description |
+|---------------|----------|---------|-------------|
+| [IniFile](http://www.horstmuc.de/wbat32.htm#inifile) ([DOS version](http://www.horstmuc.de/div.htm#inifile)) | Windows (x86), MS-DOS | Closed-source freeware | Can set and remove properties in INI files. Can retrieve properties as a list of batch file `set` commands to set the corresponding variables. Changes files in place. |
+| [crudini](https://github.com/pixelb/crudini/) | Any with Python 2.x | GNU GPLv2 | Can set and remove properties in INI files. Can retrieve properties as shell script commands to set the corresponding variables. Can output updated INI data or change files in place. |
 
 # Configuration files
 
